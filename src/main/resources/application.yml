@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: Proyecto_Spring
+  datasource:
+    url: jdbc:mysql://localhost:3306/Bd_Reservas
+    username: root
+    password: ""
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+security:
+  secret-key: miClaveSuperMegaSecreta1234567890
+  expiration: 200000
